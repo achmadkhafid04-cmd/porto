@@ -556,10 +556,19 @@ footer i {
         text-align: center;
         justify-content: center;
         gap: 2rem;
+        padding-top: 120px;
+        padding-bottom: 40px;
+        min-height: auto;
+    }
+
+    .image-blob {
+        width: 320px;
+        height: 320px;
     }
 
     .hero-buttons {
         justify-content: center;
+        flex-wrap: wrap;
     }
 
     .social-icons {
@@ -594,14 +603,44 @@ footer i {
     }
 
     .name {
-        font-size: 3rem;
+        font-size: 2.5rem;
     }
 
     .role {
-        font-size: 1.5rem;
+        font-size: 1.2rem;
     }
     
     .input-group {
         flex-direction: column;
+    }
+
+    .image-blob {
+        width: 250px;
+        height: 250px;
+    }
+
+    section {
+        padding: 4rem 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .image-blob {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .name {
+        font-size: 2rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
     }
 }
